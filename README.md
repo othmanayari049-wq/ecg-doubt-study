@@ -171,9 +171,9 @@ Mistakes found during the work, kept here on purpose:
 | Source | Licence | Link |
 |---|---|---|
 | PTB-XL 1.0.3 | CC BY 4.0 | [10.1038/s41597-020-0495-6](https://doi.org/10.1038/s41597-020-0495-6) |
-| MIMIC-IV-ECG 1.0 | ODbL | [10.13026/4nqg-sb35](https://doi.org/10.13026/4nqg-sb35) |
+| MIMIC-IV-ECG 1.0 | ODbL | [10.13026/4nqg-sb35](https://doi.org/10.13026/4nqg-sb35), paper [10.1038/s41597-026-08661-7](https://doi.org/10.1038/s41597-026-08661-7) |
 | PTB, from the PhysioNet/CinC Challenge 2021 | CC BY 4.0 | [10.13026/34va-7q14](https://doi.org/10.13026/34va-7q14) |
-| ECGFounder | MIT | [arXiv:2410.04133](https://arxiv.org/abs/2410.04133) |
+| ECGFounder | MIT | [10.1056/AIoa2401033](https://doi.org/10.1056/AIoa2401033) |
 
 The code is under the [MIT licence](LICENSE). The full data sets are not included. The parts that come from PTB-XL (example ECGs, traces in the figures, and the patient and ECG numbers in `results/results_settled.csv`) stay under CC BY 4.0; the signals were filtered and resampled. Please cite the data sets if you use them.
 
