@@ -51,12 +51,11 @@ To score your own recording, run `python code/demo.py my_ecg.npy`. The file must
 ## How the study works
 
 ```mermaid
-flowchart LR
+flowchart TB
     A["<b>Other patients</b><br>clear ECGs only"] -- training --> N(["<b>Network</b>"])
-    B["<b>Test patient</b><br>doubtful ECG<br>“possible infarct”"] --> N
-    N --> S["Score"]
-    C["<b>Same patient</b><br>another ECG,<br>read with certainty"] -- answer --> E{"Compare"}
-    S --> E
+    B["<b>Test patient</b><br>doubtful ECG"] --> N
+    N --> S["<b>Score</b>"]
+    S -- compared with --> C["<b>Same patient</b><br>another ECG, read with certainty"]
 ```
 
 The network is a small one-dimensional residual network (449,441 parameters) that reads all 12 leads for 10 seconds. Five copies with different random starts are averaged. Test patients were never used for training.
