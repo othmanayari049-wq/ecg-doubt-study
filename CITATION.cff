@@ -3,6 +3,7 @@ message: "If you use this code, please cite it as below."
 title: "ECG doubt study: code, protocols, results and trained networks"
 type: software
 version: 1.0.0
+doi: 10.5281/zenodo.25690723
 repository-code: "https://github.com/othmanayari049-wq/ecg-doubt-study"
 date-released: 2026-12-27
 license: MIT

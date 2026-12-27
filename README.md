@@ -1,6 +1,7 @@
 <h1 align="center">When the ECG report says “possible infarct”</h1>
 <p align="center"><b>Can a neural network settle the doubt?</b><br>Code, protocols, results and 18 trained networks</p>
 <p align="center">
+<a href="https://doi.org/10.5281/zenodo.25690723"><img alt="DOI: 10.5281/zenodo.25690723" src="https://zenodo.org/badge/DOI/10.5281/zenodo.25690723.svg"></a>
 <a href="LICENSE"><img alt="Licence: MIT" src="https://img.shields.io/badge/code-MIT-174f9e"></a>
 <img alt="Python 3.13" src="https://img.shields.io/badge/python-3.13-174f9e">
 <img alt="PyTorch 2.16" src="https://img.shields.io/badge/pytorch-2.16-174f9e">
@@ -178,7 +179,9 @@ The code is under the [MIT licence](LICENSE). The full data sets are not include
 
 ## Citation
 
-Mohamed Othman Ayari, Qatar University. *ECG doubt study: code, protocols, results and trained networks*, version 1.0.0, 2026. GitHub's “Cite this repository” button gives other formats.
+> Ayari, M. O. (2026). *ECG doubt study: code, protocols, results and trained networks* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25690723
+
+This DOI points to version 1.0.0, the version behind the paper. GitHub's “Cite this repository” button gives other formats.
 
 ## Use of AI
 
