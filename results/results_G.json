@@ -1,0 +1,70 @@
+{
+ "all leads": {
+  "all": [
+   0.782,
+   414
+  ],
+  "doubt about inferior wall only": [
+   0.806,
+   234
+  ],
+  "doubt about anterior or lateral wall only": [
+   0.742,
+   145
+  ]
+ },
+ "without II, III, aVF": {
+  "all": [
+   0.75,
+   414
+  ],
+  "doubt about inferior wall only": [
+   0.739,
+   234
+  ],
+  "doubt about anterior or lateral wall only": [
+   0.758,
+   145
+  ]
+ },
+ "without V1 to V4": {
+  "all": [
+   0.664,
+   414
+  ],
+  "doubt about inferior wall only": [
+   0.726,
+   234
+  ],
+  "doubt about anterior or lateral wall only": [
+   0.549,
+   145
+  ]
+ },
+ "without I, aVL, V5, V6": {
+  "all": [
+   0.771,
+   414
+  ],
+  "doubt about inferior wall only": [
+   0.791,
+   234
+  ],
+  "doubt about anterior or lateral wall only": [
+   0.739,
+   145
+  ]
+ },
+ "reader": {
+  "same": [
+   0.761,
+   78,
+   208
+  ],
+  "different": [
+   0.75,
+   8,
+   15
+  ]
+ }
+}

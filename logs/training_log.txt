@@ -1,0 +1,67 @@
+train/val/test 14824 1840 1833 infarct share 0.14 0.135 0.116
+parameters 449441
+seed 0 epoch 0 loss 0.282 val AUC 0.9278 31s
+seed 0 epoch 1 loss 0.214 val AUC 0.9365 32s
+seed 0 epoch 2 loss 0.190 val AUC 0.9585 31s
+seed 0 epoch 3 loss 0.168 val AUC 0.9611 35s
+seed 0 epoch 4 loss 0.149 val AUC 0.9646 29s
+seed 0 epoch 5 loss 0.141 val AUC 0.9513 29s
+seed 0 epoch 6 loss 0.126 val AUC 0.9659 30s
+seed 0 epoch 7 loss 0.115 val AUC 0.9686 29s
+seed 0 epoch 8 loss 0.105 val AUC 0.9689 28s
+seed 0 epoch 9 loss 0.091 val AUC 0.9709 29s
+seed 0 epoch 10 loss 0.081 val AUC 0.9686 29s
+seed 0 epoch 11 loss 0.070 val AUC 0.9705 29s
+seed 0 fold-10 AUC 0.9731003303773257
+seed 1 epoch 0 loss 0.315 val AUC 0.9284 30s
+seed 1 epoch 1 loss 0.216 val AUC 0.9213 33s
+seed 1 epoch 2 loss 0.187 val AUC 0.9421 29s
+seed 1 epoch 3 loss 0.167 val AUC 0.9538 29s
+seed 1 epoch 4 loss 0.151 val AUC 0.9609 30s
+seed 1 epoch 5 loss 0.139 val AUC 0.9542 29s
+seed 1 epoch 6 loss 0.127 val AUC 0.9672 28s
+seed 1 epoch 7 loss 0.115 val AUC 0.9654 28s
+seed 1 epoch 8 loss 0.108 val AUC 0.9643 28s
+seed 1 epoch 9 loss 0.095 val AUC 0.9650 29s
+seed 1 epoch 10 loss 0.084 val AUC 0.9686 29s
+seed 1 epoch 11 loss 0.078 val AUC 0.9684 30s
+seed 1 fold-10 AUC 0.9731495971715064
+seed 2 epoch 0 loss 0.284 val AUC 0.9281 29s
+seed 2 epoch 1 loss 0.207 val AUC 0.9338 29s
+seed 2 epoch 2 loss 0.189 val AUC 0.9408 29s
+seed 2 epoch 3 loss 0.170 val AUC 0.9563 28s
+seed 2 epoch 4 loss 0.150 val AUC 0.9649 28s
+seed 2 epoch 5 loss 0.140 val AUC 0.9577 29s
+seed 2 epoch 6 loss 0.131 val AUC 0.9671 28s
+seed 2 epoch 7 loss 0.120 val AUC 0.9636 28s
+seed 2 epoch 8 loss 0.111 val AUC 0.9657 28s
+seed 2 epoch 9 loss 0.096 val AUC 0.9700 28s
+seed 2 epoch 10 loss 0.086 val AUC 0.9688 28s
+seed 2 epoch 11 loss 0.077 val AUC 0.9680 28s
+seed 2 fold-10 AUC 0.968831507563902
+seed 3 epoch 0 loss 0.294 val AUC 0.9253 28s
+seed 3 epoch 1 loss 0.208 val AUC 0.9333 28s
+seed 3 epoch 2 loss 0.186 val AUC 0.9531 28s
+seed 3 epoch 3 loss 0.166 val AUC 0.9536 28s
+seed 3 epoch 4 loss 0.155 val AUC 0.9537 28s
+seed 3 epoch 5 loss 0.138 val AUC 0.9591 28s
+seed 3 epoch 6 loss 0.125 val AUC 0.9582 29s
+seed 3 epoch 7 loss 0.119 val AUC 0.9630 29s
+seed 3 epoch 8 loss 0.110 val AUC 0.9638 28s
+seed 3 epoch 9 loss 0.095 val AUC 0.9675 29s
+seed 3 epoch 10 loss 0.081 val AUC 0.9683 28s
+seed 3 epoch 11 loss 0.078 val AUC 0.9686 28s
+seed 3 fold-10 AUC 0.9672868486640006
+seed 4 epoch 0 loss 0.292 val AUC 0.9396 29s
+seed 4 epoch 1 loss 0.210 val AUC 0.9421 29s
+seed 4 epoch 2 loss 0.190 val AUC 0.9539 28s
+seed 4 epoch 3 loss 0.168 val AUC 0.9486 29s
+seed 4 epoch 4 loss 0.154 val AUC 0.9583 29s
+seed 4 epoch 5 loss 0.142 val AUC 0.9609 28s
+seed 4 epoch 6 loss 0.128 val AUC 0.9652 28s
+seed 4 epoch 7 loss 0.118 val AUC 0.9638 28s
+seed 4 epoch 8 loss 0.111 val AUC 0.9689 28s
+seed 4 epoch 9 loss 0.097 val AUC 0.9678 28s
+seed 4 epoch 10 loss 0.084 val AUC 0.9677 28s
+seed 4 epoch 11 loss 0.079 val AUC 0.9664 28s
+seed 4 fold-10 AUC 0.9732655190401669

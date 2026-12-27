@@ -1,0 +1,372 @@
+{
+ "F": {
+  "all": {
+   "below low threshold": [
+    15,
+    104
+   ],
+   "between": [
+    32,
+    106
+   ],
+   "above high threshold": [
+    120,
+    204
+   ]
+  },
+  "doctor-read": {
+   "below low threshold": [
+    6,
+    54
+   ],
+   "between": [
+    14,
+    50
+   ],
+   "above high threshold": [
+    58,
+    108
+   ]
+  },
+  "thresholds (score)": [
+   -3.9158618450164795,
+   -1.755351185798645
+  ]
+ },
+ "E": {
+  "ECGFounder, no training": [
+   0.714,
+   0.663,
+   0.766
+  ],
+  "ECGFounder features, trained": [
+   0.791,
+   0.745,
+   0.835
+  ],
+  "first network": [
+   0.782,
+   0.736,
+   0.825
+  ],
+  "mean rank of both": [
+   0.802,
+   0.757,
+   0.846
+  ],
+  "ordinary fold 10: no training": [
+   0.927,
+   0.909,
+   0.945
+  ],
+  "ordinary fold 10: trained": [
+   0.975,
+   0.966,
+   0.983
+  ]
+ },
+ "E, doctor-read": {
+  "ECGFounder, no training": [
+   0.764,
+   0.694,
+   0.828
+  ],
+  "ECGFounder features, trained": [
+   0.831,
+   0.772,
+   0.884
+  ],
+  "first network": [
+   0.792,
+   0.724,
+   0.854
+  ],
+  "mean rank of both": [
+   0.826,
+   0.766,
+   0.881
+  ]
+ },
+ "C": {
+  "wording": [
+   0.662,
+   0.594,
+   0.729
+  ],
+  "network, doctor labels only": [
+   0.794,
+   0.726,
+   0.854
+  ],
+  "first network": [
+   0.791,
+   0.722,
+   0.852
+  ],
+  "gain over wording": [
+   0.132,
+   0.054,
+   0.203
+  ],
+  "doctor-only minus first network": [
+   0.003,
+   -0.025,
+   0.03
+  ],
+  "all 414, doctor labels only": [
+   0.773,
+   0.725,
+   0.817
+  ],
+  "ordinary test (doctor ECGs), per seed": [
+   0.965,
+   0.966,
+   0.965,
+   0.969,
+   0.958
+  ],
+  "n": [
+   78,
+   212
+  ]
+ },
+ "A2": {
+  "nearest": {
+   "machine record, logistic": [
+    0.704,
+    0.684,
+    0.723
+   ],
+   "machine record, boosting": [
+    0.695,
+    0.678,
+    0.714
+   ],
+   "record + US network, boosting": [
+    0.782,
+    0.766,
+    0.8
+   ],
+   "record + US network, logistic": [
+    0.804,
+    0.788,
+    0.821
+   ],
+   "PTB-XL network, unchanged": [
+    0.706,
+    0.686,
+    0.726
+   ],
+   "US-trained network": [
+    0.796,
+    0.779,
+    0.814
+   ],
+   "gain, boosting": [
+    0.087,
+    0.071,
+    0.103
+   ],
+   "gain, logistic": [
+    0.1,
+    0.083,
+    0.116
+   ],
+   "US network minus record (boosting)": [
+    0.101,
+    0.08,
+    0.12
+   ],
+   "n": [
+    857,
+    3994
+   ],
+   "confirmed by third": [
+    [
+     61,
+     1331
+    ],
+    [
+     218,
+     1331
+    ],
+    [
+     578,
+     1332
+    ]
+   ]
+  },
+  "consensus": {
+   "machine record, logistic": [
+    0.774,
+    0.743,
+    0.8
+   ],
+   "machine record, boosting": [
+    0.748,
+    0.717,
+    0.776
+   ],
+   "record + US network, boosting": [
+    0.869,
+    0.845,
+    0.889
+   ],
+   "record + US network, logistic": [
+    0.892,
+    0.871,
+    0.91
+   ],
+   "PTB-XL network, unchanged": [
+    0.794,
+    0.764,
+    0.822
+   ],
+   "US-trained network": [
+    0.888,
+    0.866,
+    0.906
+   ],
+   "gain, boosting": [
+    0.121,
+    0.095,
+    0.148
+   ],
+   "gain, logistic": [
+    0.118,
+    0.093,
+    0.143
+   ],
+   "US network minus record (boosting)": [
+    0.14,
+    0.108,
+    0.173
+   ],
+   "n": [
+    266,
+    2182
+   ],
+   "confirmed by third": [
+    [
+     4,
+     727
+    ],
+    [
+     34,
+     727
+    ],
+    [
+     228,
+     728
+    ]
+   ]
+  }
+ },
+ "D": {
+  "infarct": {
+   "wording": [
+    0.615,
+    0.568,
+    0.665
+   ],
+   "wording + age + sex": [
+    0.596,
+    0.548,
+    0.647
+   ],
+   "network": [
+    0.78,
+    0.735,
+    0.825
+   ],
+   "gain over wording + age + sex": [
+    0.185,
+    0.128,
+    0.236
+   ],
+   "n": [
+    167,
+    414
+   ]
+  },
+  "hypertrophy": {
+   "wording": [
+    0.537,
+    0.475,
+    0.593
+   ],
+   "wording + age + sex": [
+    0.47,
+    0.409,
+    0.526
+   ],
+   "network": [
+    0.787,
+    0.715,
+    0.846
+   ],
+   "gain over wording + age + sex": [
+    0.317,
+    0.229,
+    0.407
+   ],
+   "n": [
+    66,
+    197
+   ]
+  },
+  "ST-T change": {
+   "wording": [
+    0.483,
+    0.446,
+    0.516
+   ],
+   "wording + age + sex": [
+    0.575,
+    0.476,
+    0.669
+   ],
+   "network": [
+    0.779,
+    0.686,
+    0.857
+   ],
+   "gain over wording + age + sex": [
+    0.203,
+    0.066,
+    0.332
+   ],
+   "n": [
+    76,
+    121
+   ]
+  },
+  "ordinary test per seed": [
+   [
+    0.9725547389953785,
+    0.9363422870718454,
+    0.9477276067734723
+   ],
+   [
+    0.9710520999065586,
+    0.9397602424882351,
+    0.9492113345040187
+   ],
+   [
+    0.9748623633103518,
+    0.940006007591411,
+    0.9458385227703471
+   ],
+   [
+    0.9754116473470212,
+    0.9402199142552862,
+    0.9480308503972337
+   ],
+   [
+    0.9711594312700458,
+    0.9422543031649083,
+    0.9452475071362818
+   ]
+  ]
+ }
+}

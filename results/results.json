@@ -1,0 +1,145 @@
+{
+ "network": [
+  0.782,
+  0.735,
+  0.827
+ ],
+ "wording only": [
+  0.483,
+  0.422,
+  0.543
+ ],
+ "record details": [
+  0.617,
+  0.562,
+  0.67
+ ],
+ "record details + network": [
+  0.779,
+  0.732,
+  0.825
+ ],
+ "wording + network": [
+  0.775,
+  0.727,
+  0.82
+ ],
+ "age only": [
+  0.375,
+  0.32,
+  0.428
+ ],
+ "gain: record details + network minus record details": [
+  0.163,
+  0.112,
+  0.214
+ ],
+ "gain: network minus record details": [
+  0.165,
+  0.103,
+  0.228
+ ],
+ "gain: network minus wording only": [
+  0.299,
+  0.236,
+  0.363
+ ],
+ "check: wording 15 %": [
+  0.726,
+  0.65,
+  0.8,
+  69,
+  159
+ ],
+ "check: wording 35 %": [
+  0.8,
+  0.56,
+  0.99,
+  7,
+  15
+ ],
+ "check: wording 50 %": [
+  0.798,
+  0.72,
+  0.87,
+  77,
+  65
+ ],
+ "check: wording 80 %": [
+  0.839,
+  0.61,
+  1.0,
+  14,
+  8
+ ],
+ "check: device AT-6 family": [
+  0.762,
+  0.66,
+  0.85,
+  46,
+  62
+ ],
+ "check: device CS-12 family": [
+  0.767,
+  0.68,
+  0.84,
+  47,
+  92
+ ],
+ "check: device CS100 3": [
+  0.809,
+  0.74,
+  0.87,
+  74,
+  93
+ ],
+ "check: settled on another device type": [
+  0.715,
+  0.51,
+  0.89,
+  15,
+  18
+ ],
+ "check: settled on same device type": [
+  0.79,
+  0.74,
+  0.83,
+  152,
+  229
+ ],
+ "check: settled within 7 days": [
+  0.815,
+  0.74,
+  0.89,
+  67,
+  91
+ ],
+ "check: settled after 7 days": [
+  0.765,
+  0.71,
+  0.82,
+  100,
+  156
+ ],
+ "check: settling ECG later": [
+  0.74,
+  0.67,
+  0.8,
+  94,
+  126
+ ],
+ "check: settling ECG earlier": [
+  0.833,
+  0.77,
+  0.89,
+  73,
+  121
+ ],
+ "check: no patients with both kinds": [
+  0.808,
+  0.76,
+  0.86,
+  142,
+  247
+ ]
+}

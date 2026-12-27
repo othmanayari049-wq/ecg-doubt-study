@@ -1,0 +1,173 @@
+doctor train/val/test 9562 1680 1683 positives [913.0]
+doctor seed 0 epoch 0 val 0.8764 60s
+doctor seed 0 epoch 1 val 0.9077 19s
+doctor seed 0 epoch 2 val 0.9326 18s
+doctor seed 0 epoch 3 val 0.9461 23s
+doctor seed 0 epoch 4 val 0.9520 75s
+doctor seed 0 epoch 5 val 0.9544 340s
+doctor seed 0 epoch 6 val 0.9594 18s
+doctor seed 0 epoch 7 val 0.9518 18s
+doctor seed 0 epoch 8 val 0.9556 18s
+doctor seed 0 epoch 9 val 0.9585 18s
+doctor seed 0 epoch 10 val 0.9615 18s
+doctor seed 0 epoch 11 val 0.9614 18s
+doctor 0 done {"val": 0.9614751458864388, "test": [0.9649310818909295]}
+doctor seed 1 epoch 0 val 0.9210 18s
+doctor seed 1 epoch 1 val 0.9401 18s
+doctor seed 1 epoch 2 val 0.9070 19s
+doctor seed 1 epoch 3 val 0.9545 19s
+doctor seed 1 epoch 4 val 0.9672 19s
+doctor seed 1 epoch 5 val 0.9555 19s
+doctor seed 1 epoch 6 val 0.9598 19s
+doctor seed 1 epoch 7 val 0.9641 19s
+doctor seed 1 epoch 8 val 0.9671 19s
+doctor seed 1 epoch 9 val 0.9682 19s
+doctor seed 1 epoch 10 val 0.9670 20s
+doctor seed 1 epoch 11 val 0.9671 20s
+doctor 1 done {"val": 0.9682254972477947, "test": [0.9658405894172806]}
+doctor seed 2 epoch 0 val 0.9265 19s
+doctor seed 2 epoch 1 val 0.9351 19s
+doctor seed 2 epoch 2 val 0.9195 20s
+doctor seed 2 epoch 3 val 0.9555 18s
+doctor seed 2 epoch 4 val 0.9474 19s
+doctor seed 2 epoch 5 val 0.9596 19s
+doctor seed 2 epoch 6 val 0.9654 19s
+doctor seed 2 epoch 7 val 0.9624 19s
+doctor seed 2 epoch 8 val 0.9571 20s
+doctor seed 2 epoch 9 val 0.9669 19s
+doctor seed 2 epoch 10 val 0.9684 18s
+doctor seed 2 epoch 11 val 0.9695 19s
+doctor 2 done {"val": 0.9694925047926592, "test": [0.9651038178164768]}
+doctor seed 3 epoch 0 val 0.9317 20s
+doctor seed 3 epoch 1 val 0.9353 20s
+doctor seed 3 epoch 2 val 0.9438 19s
+doctor seed 3 epoch 3 val 0.9541 19s
+doctor seed 3 epoch 4 val 0.9660 20s
+doctor seed 3 epoch 5 val 0.9642 24s
+doctor seed 3 epoch 6 val 0.9622 22s
+doctor seed 3 epoch 7 val 0.9627 19s
+doctor seed 3 epoch 8 val 0.9661 20s
+doctor seed 3 epoch 9 val 0.9633 20s
+doctor seed 3 epoch 10 val 0.9632 20s
+doctor seed 3 epoch 11 val 0.9642 20s
+doctor 3 done {"val": 0.9661368909861894, "test": [0.9687242218070292]}
+doctor seed 4 epoch 0 val 0.9202 19s
+doctor seed 4 epoch 1 val 0.9083 20s
+doctor seed 4 epoch 2 val 0.9421 23s
+doctor seed 4 epoch 3 val 0.9291 20s
+doctor seed 4 epoch 4 val 0.9428 20s
+doctor seed 4 epoch 5 val 0.9494 24s
+doctor seed 4 epoch 6 val 0.9442 20s
+doctor seed 4 epoch 7 val 0.9665 20s
+doctor seed 4 epoch 8 val 0.9643 20s
+doctor seed 4 epoch 9 val 0.9674 19s
+doctor seed 4 epoch 10 val 0.9670 19s
+doctor seed 4 epoch 11 val 0.9661 20s
+doctor 4 done {"val": 0.9674129270883807, "test": [0.9580674727676526]}
+mimic train/val/test 17961 1995 0 positives [5405.0]
+mimic seed 0 epoch 0 val 0.9544 158s
+mimic seed 0 epoch 1 val 0.9607 35s
+mimic seed 0 epoch 2 val 0.9620 34s
+mimic seed 0 epoch 3 val 0.9699 35s
+mimic seed 0 epoch 4 val 0.9699 35s
+mimic seed 0 epoch 5 val 0.9717 34s
+mimic seed 0 epoch 6 val 0.9773 35s
+mimic seed 0 epoch 7 val 0.9818 38s
+mimic seed 0 epoch 8 val 0.9798 37s
+mimic seed 0 epoch 9 val 0.9847 35s
+mimic seed 0 epoch 10 val 0.9833 36s
+mimic seed 0 epoch 11 val 0.9849 36s
+mimic 0 done {"val": 0.984896509491733, "test": null}
+mimic seed 1 epoch 0 val 0.9185 37s
+mimic seed 1 epoch 1 val 0.9581 39s
+mimic seed 1 epoch 2 val 0.9669 40s
+mimic seed 1 epoch 3 val 0.9759 42s
+mimic seed 1 epoch 4 val 0.9761 41s
+mimic seed 1 epoch 5 val 0.9782 36s
+mimic seed 1 epoch 6 val 0.9823 35s
+mimic seed 1 epoch 7 val 0.9833 35s
+mimic seed 1 epoch 8 val 0.9828 35s
+mimic seed 1 epoch 9 val 0.9859 35s
+mimic seed 1 epoch 10 val 0.9862 35s
+mimic seed 1 epoch 11 val 0.9867 35s
+mimic 1 done {"val": 0.9867115737905695, "test": null}
+mimic seed 2 epoch 0 val 0.9401 35s
+mimic seed 2 epoch 1 val 0.9575 35s
+mimic seed 2 epoch 2 val 0.9694 34s
+mimic seed 2 epoch 3 val 0.9724 33s
+mimic seed 2 epoch 4 val 0.9731 34s
+mimic seed 2 epoch 5 val 0.9754 34s
+mimic seed 2 epoch 6 val 0.9758 34s
+mimic seed 2 epoch 7 val 0.9793 34s
+mimic seed 2 epoch 8 val 0.9812 34s
+mimic seed 2 epoch 9 val 0.9833 34s
+mimic seed 2 epoch 10 val 0.9843 34s
+mimic seed 2 epoch 11 val 0.9841 34s
+mimic 2 done {"val": 0.9842547458665032, "test": null}
+multi train/val/test 16108 2019 2025 positives [1968.0, 1047.0, 3195.0]
+multi seed 0 epoch 0 val 0.9079 533s
+multi seed 0 epoch 1 val 0.8997 36s
+multi seed 0 epoch 2 val 0.9224 30s
+multi seed 0 epoch 3 val 0.9248 31s
+multi seed 0 epoch 4 val 0.9350 32s
+multi seed 0 epoch 5 val 0.9431 31s
+multi seed 0 epoch 6 val 0.9381 31s
+multi seed 0 epoch 7 val 0.9346 31s
+multi seed 0 epoch 8 val 0.9454 31s
+multi seed 0 epoch 9 val 0.9478 32s
+multi seed 0 epoch 10 val 0.9474 31s
+multi seed 0 epoch 11 val 0.9483 31s
+multi 0 done {"val": 0.948250488824876, "test": [0.9725547389953785, 0.9363422870718454, 0.9477276067734723]}
+multi seed 1 epoch 0 val 0.9000 32s
+multi seed 1 epoch 1 val 0.9044 35s
+multi seed 1 epoch 2 val 0.9136 33s
+multi seed 1 epoch 3 val 0.9323 37s
+multi seed 1 epoch 4 val 0.9392 34s
+multi seed 1 epoch 5 val 0.9278 37s
+multi seed 1 epoch 6 val 0.9413 38s
+multi seed 1 epoch 7 val 0.9408 34s
+multi seed 1 epoch 8 val 0.9463 31s
+multi seed 1 epoch 9 val 0.9477 32s
+multi seed 1 epoch 10 val 0.9475 33s
+multi seed 1 epoch 11 val 0.9476 31s
+multi 1 done {"val": 0.9477186566022903, "test": [0.9710520999065586, 0.9397602424882351, 0.9492113345040187]}
+multi seed 2 epoch 0 val 0.9208 34s
+multi seed 2 epoch 1 val 0.8788 35s
+multi seed 2 epoch 2 val 0.9261 34s
+multi seed 2 epoch 3 val 0.9302 37s
+multi seed 2 epoch 4 val 0.9313 35s
+multi seed 2 epoch 5 val 0.9380 31s
+multi seed 2 epoch 6 val 0.9469 35s
+multi seed 2 epoch 7 val 0.9463 33s
+multi seed 2 epoch 8 val 0.9477 33s
+multi seed 2 epoch 9 val 0.9496 39s
+multi seed 2 epoch 10 val 0.9501 42s
+multi seed 2 epoch 11 val 0.9505 35s
+multi 2 done {"val": 0.9504794633814297, "test": [0.9748623633103518, 0.940006007591411, 0.9458385227703471]}
+multi seed 3 epoch 0 val 0.9016 34s
+multi seed 3 epoch 1 val 0.9070 32s
+multi seed 3 epoch 2 val 0.9290 32s
+multi seed 3 epoch 3 val 0.9351 31s
+multi seed 3 epoch 4 val 0.9394 33s
+multi seed 3 epoch 5 val 0.9395 31s
+multi seed 3 epoch 6 val 0.9318 31s
+multi seed 3 epoch 7 val 0.9468 34s
+multi seed 3 epoch 8 val 0.9477 31s
+multi seed 3 epoch 9 val 0.9492 31s
+multi seed 3 epoch 10 val 0.9491 30s
+multi seed 3 epoch 11 val 0.9503 30s
+multi 3 done {"val": 0.9502520341247086, "test": [0.9754116473470212, 0.9402199142552862, 0.9480308503972337]}
+multi seed 4 epoch 0 val 0.9058 31s
+multi seed 4 epoch 1 val 0.9213 32s
+multi seed 4 epoch 2 val 0.9237 32s
+multi seed 4 epoch 3 val 0.9361 41s
+multi seed 4 epoch 4 val 0.9387 36s
+multi seed 4 epoch 5 val 0.9332 31s
+multi seed 4 epoch 6 val 0.9435 35s
+multi seed 4 epoch 7 val 0.9487 33s
+multi seed 4 epoch 8 val 0.9489 31s
+multi seed 4 epoch 9 val 0.9530 33s
+multi seed 4 epoch 10 val 0.9528 32s
+multi seed 4 epoch 11 val 0.9528 34s
+multi 4 done {"val": 0.953030930091928, "test": [0.9711594312700458, 0.9422543031649083, 0.9452475071362818]}
+ALLDONE

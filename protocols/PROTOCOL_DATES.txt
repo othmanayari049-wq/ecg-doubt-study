@@ -1,0 +1,4 @@
+9ee3147  Sat Dec 26 19:27:25 2026 +0300  Second study: results, checks, corrections
+6278d32  Sat Dec 26 17:41:23 2026 +0300  Protocol 2, fixed before new tests
+3d0fd51  Sat Dec 26 16:17:44 2026 +0300  Evaluation code, written before results
+dcb0c99  Sat Dec 26 16:11:37 2026 +0300  Protocol, fixed before training

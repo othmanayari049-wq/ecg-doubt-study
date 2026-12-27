@@ -1,0 +1,96 @@
+{
+ "all": {
+  "wording": [
+   0.616,
+   0.565,
+   0.661
+  ],
+  "record": [
+   0.589,
+   0.538,
+   0.639
+  ],
+  "wording + network": [
+   0.777,
+   0.728,
+   0.821
+  ],
+  "record + network": [
+   0.73,
+   0.682,
+   0.775
+  ],
+  "record, forest": [
+   0.63,
+   0.583,
+   0.679
+  ],
+  "network": [
+   0.782,
+   0.732,
+   0.826
+  ],
+  "gain record + network - record": [
+   0.141,
+   0.103,
+   0.18
+  ],
+  "gain network - wording": [
+   0.166,
+   0.112,
+   0.226
+  ],
+  "gain network - record": [
+   0.193,
+   0.137,
+   0.254
+  ]
+ },
+ "doctor": {
+  "wording": [
+   0.662,
+   0.594,
+   0.732
+  ],
+  "record": [
+   0.627,
+   0.555,
+   0.703
+  ],
+  "wording + network": [
+   0.79,
+   0.724,
+   0.855
+  ],
+  "record + network": [
+   0.703,
+   0.634,
+   0.769
+  ],
+  "record, forest": [
+   0.681,
+   0.604,
+   0.757
+  ],
+  "network": [
+   0.791,
+   0.725,
+   0.853
+  ],
+  "gain record + network - record": [
+   0.076,
+   0.039,
+   0.114
+  ],
+  "gain network - wording": [
+   0.129,
+   0.059,
+   0.205
+  ],
+  "gain network - record": [
+   0.164,
+   0.078,
+   0.249
+  ]
+ }
+}

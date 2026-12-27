@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "ECG doubt study: code, protocols, results and trained networks"
+type: software
+version: 1.0.0
+repository-code: "https://github.com/othmanayari049-wq/ecg-doubt-study"
+date-released: 2026-12-27
+license: MIT
+authors:
+  - family-names: Ayari
+    given-names: Mohamed Othman
+    affiliation: Qatar University
+keywords: [electrocardiogram, myocardial infarction, diagnostic uncertainty, deep learning, PTB-XL, MIMIC-IV-ECG]
